@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>By Castelli desing</title>
+    <link rel="stylesheet" href="./../css/estilos.css">
+</head>
+<body>
+    <header>
+    <nav class="nav-links">
+        <ul>
+            <li><a href="./../index.html">Inicio</a></li>
+            <li><a href="./contacto.html">Contacto</a></li>
+            <li class="menu-item active"><a href="#">Presupuestos</a></li>
+            <li><a href="./productos.html">Productos</a></li>
+        </ul>
+    </nav>
+    <div class="hero">
+        <img src="./../assets/logo/Logo1.png" alt="logo empresa ecofriend" width="500" height="500"> 
+    </div>
+    
+    </header>
+    <main>
+            <div class="presupuesto">
+                <h2>Presupuesto</h2>
+               <p>Tienes alguna duda? te interesa solicitar un presupuesto? dejanos tu mensaje</p>
+            </div>
+  
+        <div class="form-presupuesto">
+            <form id="Myform" action="#" method="get" target="_self">
+                <ul class="formulario">
+                    <li>
+                        <label for="first-name">Nombre</label>
+                        <input type="text" id="first-name" name="first-name" placeholder="Escriba su nombre" pattern="[A-Z a-z]{3,15}" title="Escriba su Nombre" required>
+                    </li>
+                    <li>
+                       <label for="email">Email</label>
+                       <input type="email" id="email" name="email" placeholder="Escriba su Email" pattern="[A-Za-z0-9_-.]+@[a-z0-9_-.]+\.[a-z]{2,4}" title="Escriba su Email" required>
+                    </li>
+                    <li>
+                        <label for="telefono">Telefono</label>
+                        <input type="tel" id="telefono" name="telefono" placeholder="Escriba su Telefono" pattern="[0-9]" title="Escriba su telefono" required>
+                     </li>
+                    <li>
+                        <label for="mensaje">Mensaje</label>
+                        <textarea rows="6"  id="mensaje" placeholder="Indicar su Mensaje" title="Escriba su mensaje"></textarea>
+                    </li>
+                   
+                </ul>
+                <ul>
+                    <li class="aceptacion">
+                        <input type="checkbox" name="aceptacion" value="si" id="aceptacion" required><label >Acepta los terminos y condiciones</label>
+                    </li>
+                    <li class="liButtons">
+                        <button type="reset">Borrar</button> 
+                        <button type="submit">Enviar</button> 
+                    </li>
+            </ul>
+                   
+
+            </form>
+        </div>
+
+    </main>
+    <footer>
+        <div class="contenedor-icon">
+            <div class="derechos">
+                <p>Todos los derechos reservados</p>
+             </div>
+            <div class="iconos">    
+                <div class="icono">
+                    <img src="./../assets/icons/address.png" alt="direccion" width="512" height="512" class="icon">
+                    <div class="detalle-icon">
+                        <p>Direccion</p>
+                        <p>Via Roma, 1 Roma.
+                        </p>
+                    </div>
+                </div>
+                <div class="icono">
+                    <img src="./../assets/icons/phone-ringing.png" alt="telefono" width="512" height="512" class="icon">
+                    <div class="detalle-icon">
+                        <p> Telefono </p>
+                        <a href="#">(555) 555-5555</a>
+                    </div>
+                </div>
+                <div class="icono">
+                    <img src="./../assets/icons/mail.png" alt="correo electronico" width="512" height="512" class="icon">
+                    <div class="detalle-icon">
+                        <p> Email </p>
+                        <a href="mailto:Chialvanicolas@outlook.it">chialvanicolas@outlook.it </a>
+                    </div>
+                </div>
+                <div class="icono">
+                    <a href="https://www.instagram.com/"> <img src="./../assets/icons/instagram.png" alt="redes" width="512" height="512" class="icon"> </a>
+                    <div class="detalle-icon">
+                        <p> Seguinos</p>
+                        <a href="https://www.instagram.com/">chialvanicolas</a>
+                    </div>
+                </div>
+                <div class="icono">
+                    <a href="https://www.facebook.com"> <img src="./../assets/icons/facebook.png" alt="redes" width="512" height="512"  class="icon" > </a>
+                    <div class="detalle-icon redes">
+                        <p> Seguinos</p>
+                        <a href="https://www.facebook.com">chialvanicolas</a>
+                    </div>
+                </div>
+                
+             </div>   
+             
+        </div>   
+       
+    </footer>  
+</body>
+</html>
